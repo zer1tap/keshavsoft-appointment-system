@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "appointmentNumber": "APT-001",
+    "patientName": "Arnab Sinha",
+    "mobileNumber": "9876543210",
+    "status": "Completed",
+    "createdAt": "2026-12-11T21:53:43.737Z",
+    "calledAt": "2026-12-11T21:54:26.054Z",
+    "completedAt": "2026-12-11T21:59:19.966Z",
+    "pk": 1
+  },
+  {
+    "appointmentNumber": "APT-002",
+    "patientName": "Riju",
+    "mobileNumber": "9873216540",
+    "status": "Completed",
+    "createdAt": "2026-12-11T21:54:07.788Z",
+    "calledAt": "2026-12-11T21:59:21.699Z",
+    "completedAt": "2026-12-11T21:59:27.765Z",
+    "pk": 2
+  }
+]
