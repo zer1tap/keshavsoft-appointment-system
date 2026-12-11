@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live Display Screen - KeshavSoft</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body class="display-body">
+  <header>
+    <h1>Patient Waiting Area Display</h1>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/doctor.html">Doctor Portal</a>
+      <a href="/display.html" class="active">Display Screen</a>
+    </nav>
+  </header>
+
+  <main class="display-container">
+    <div class="display-controls">
+      <span id="conn-status" class="conn-pill">Connecting...</span>
+      <button id="toggle-sound-btn" class="btn btn-call">Sound &amp; Voice: ON</button>
+    </div>
+
+    <section id="now-calling-card" class="now-calling-card">
+      <div class="now-calling-label">Now Calling</div>
+      <div id="display-number" class="now-calling-number">---</div>
+      <div id="display-name" class="now-calling-name">No appointment called yet</div>
+      <div id="display-status" class="now-calling-status">Status: Idle</div>
+    </section>
+
+    <section class="queue-panel">
+      <h3>Waiting Queue</h3>
+      <div id="waiting-queue" class="queue-list">
+        <div style="color:#94a3b8;">No patients currently waiting.</div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="/js/display.js"></script>
+</body>
+</html>

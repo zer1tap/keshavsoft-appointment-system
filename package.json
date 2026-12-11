@@ -1,0 +1,16 @@
+{
+  "name": "keshavsoft-appointment-system",
+  "version": "1.0.0",
+  "description": "Appointment Registration and Real-Time Notification System using KeshavSoft libraries",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@keshavsoft/json-to-tag": "latest",
+    "@keshavsoft/kschema": "latest",
+    "express": "^4.21.2",
+    "ws": "^8.18.0"
+  }
+}

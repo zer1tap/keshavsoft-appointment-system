@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doctor &amp; Registration Portal - KeshavSoft</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Registration &amp; Doctor Interface</h1>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/doctor.html" class="active">Doctor / Registration</a>
+      <a href="/display.html" target="_blank">Open Display Screen</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="stats-row">
+      <div class="stat-box">
+        <div class="num" id="stat-waiting">0</div>
+        <div class="label">Waiting</div>
+      </div>
+      <div class="stat-box">
+        <div class="num" id="stat-called">0</div>
+        <div class="label">Called</div>
+      </div>
+      <div class="stat-box">
+        <div class="num" id="stat-completed">0</div>
+        <div class="label">Completed</div>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <!-- Registration Form -->
+      <section class="card">
+        <h2>Register New Patient</h2>
+        <form id="register-form">
+          <div class="form-group">
+            <label for="patientName">Patient Name</label>
+            <input type="text" id="patientName" placeholder="e.g. Rahul Sharma" required />
+          </div>
+          <div class="form-group">
+            <label for="mobileNumber">Mobile Number (10 digits)</label>
+            <input type="tel" id="mobileNumber" placeholder="e.g. 9876543210" pattern="\d{10}" maxlength="10" required />
+          </div>
+          <button type="submit" class="btn btn-primary">Register Appointment</button>
+          <div id="form-feedback" class="alert"></div>
+        </form>
+      </section>
+
+      <!-- Appointments List -->
+      <section class="card">
+        <h2>Registered Appointments</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Apt No.</th>
+                <th>Patient Name</th>
+                <th>Mobile</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="appointments-tbody">
+              <tr>
+                <td colspan="5" style="text-align:center; color:#64748b;">Loading appointments...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script type="module" src="/js/doctor.js"></script>
+</body>
+</html>
